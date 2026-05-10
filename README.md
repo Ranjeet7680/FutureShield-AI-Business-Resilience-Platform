@@ -1,17 +1,31 @@
 # 🛡️ FutureShield AI
 
 > **"Predict. Protect. Prosper."**  
-> **Next-Generation AI-Powered Business Resilience & Future-Proofing Platform**
+> Next-Generation AI-Powered Business Resilience & Future-Proofing Platform
 
-FutureShield AI helps businesses anticipate risks, optimize operations, and make smarter strategic decisions using AI-driven analytics, automation, and predictive intelligence.
+FutureShield AI is an AI-powered business resilience platform designed to help organizations predict risks, protect operations, and drive intelligent growth using predictive analytics, automation, and smart decision-making tools.
+
+---
+
+## 🎥 Demo Video
+
+Watch the full project demo here:
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=63cLWo9uFr0" target="_blank">
+    <img src="https://img.youtube.com/vi/63cLWo9uFr0/maxresdefault.jpg" alt="FutureShield AI Demo Video" width="800">
+  </a>
+</p>
+
+Or watch directly:
+
+https://www.youtube.com/watch?v=63cLWo9uFr0
 
 ---
 
 ## 🚀 Quick Start
 
-### Installation
-
-Open PowerShell / Terminal inside the project folder and run:
+Open PowerShell / Terminal in this project folder and run:
 
 ```bash
 # Install dependencies
@@ -23,223 +37,178 @@ npm run dev
 
 Then open:
 
-**http://localhost:3000**
+```bash
+http://localhost:3000
+```
 
 ---
 
-## 🌟 Core Features
+## ✨ Features
+
+| Module | Description |
+|--------|-------------|
+| 🏛️ Executive Command Center | Real-time business intelligence dashboard |
+| 🤖 AI Business Copilot | AI-powered strategic assistant |
+| 💰 Financial Intelligence | Cash flow forecasting & anomaly detection |
+| 📈 Sales Intelligence | Sales trends, forecasting, growth analytics |
+| 👥 Customer Intelligence | Churn prediction & sentiment insights |
+| 📦 Supply Chain Intelligence | Inventory and supplier risk monitoring |
+| 🛡️ Cyber Security Center | Threat detection and security intelligence |
+| 👁️ Competitor Intelligence | Market and competitor analysis |
+| 🌐 Digital Twin Simulator | Scenario simulation engine |
+| ⚡ Automation Center | Smart workflow automation |
+| 🚨 Crisis Survival Mode | Emergency business recovery planning |
+
+---
+
+## 🏗️ Core Modules
 
 ### 🏛️ Executive Command Center
-Centralized real-time business intelligence dashboard.
-
-Features:
+Central control dashboard featuring:
 - Live revenue tracking
 - AI business health score
-- profit/loss monitoring
-- market trend analysis
-- cash burn rate insights
-- smart executive alerts
-- interactive charts & forecasting
+- monthly profit analytics
+- customer score
+- inventory health
+- cyber threat overview
+- cash burn monitoring
+- AI risk score
 
 ---
 
 ### 🤖 AI Business Copilot
-Your intelligent virtual business strategist.
-
-Features:
-- ChatGPT-style business assistant
-- document summarization
+ChatGPT-style business assistant:
+- business Q&A
 - strategic recommendations
-- KPI explanations
-- growth strategy suggestions
-- AI-generated reports
-- smart Q&A interface
-
-Example:
-> “Why did sales drop in Q2?”
+- KPI analysis
+- growth suggestions
+- intelligent insights
 
 ---
 
 ### 💰 Financial Intelligence
-Advanced financial visibility and prediction.
-
-Features:
-- cash flow forecasting
+Financial decision engine:
 - expense monitoring
-- invoice intelligence
-- fraud detection alerts
+- burn rate analysis
+- cash flow forecasting
+- anomaly detection
 - profitability insights
-- budget optimization
-- financial anomaly detection
 
 ---
 
 ### 📈 Sales Intelligence
-AI-powered revenue growth engine.
-
-Features:
+Revenue optimization tools:
 - sales forecasting
-- regional sales analysis
-- product performance analytics
-- lead scoring
-- conversion funnel insights
-- revenue trend prediction
+- region performance analysis
+- growth trend monitoring
+- product intelligence
 
 ---
 
 ### 👥 Customer Intelligence
-Understand and retain customers smarter.
-
-Features:
+Customer analytics platform:
 - churn prediction
 - sentiment analysis
-- customer segmentation
-- satisfaction tracking
+- segmentation
 - retention recommendations
-- complaint intelligence
 
 ---
 
 ### 📦 Supply Chain Intelligence
-Operational resilience and logistics optimization.
-
-Features:
+Operational resilience:
 - inventory monitoring
-- supplier risk analysis
-- shortage prediction
-- delivery tracking
-- procurement insights
-- smart stock alerts
+- supplier risk alerts
+- stock intelligence
+- logistics visibility
 
 ---
 
 ### 🛡️ Cyber Security Center
-Protect business infrastructure with AI monitoring.
-
-Features:
-- threat detection dashboard
-- suspicious login monitoring
-- phishing alerts
-- compliance tracking
-- security posture scoring
-- risk visibility
+Business protection suite:
+- threat monitoring
+- suspicious activity alerts
+- phishing detection
+- security scoring
 
 ---
 
 ### 👁️ Competitor Intelligence
-Stay ahead of the market.
-
-Features:
-- competitor tracking
-- pricing intelligence
-- market news analysis
-- sentiment monitoring
-- strategy comparison dashboard
-- AI-powered competitive alerts
+Competitive intelligence tools:
+- competitor monitoring
+- pricing comparison
+- market movement analysis
+- strategic alerts
 
 ---
 
 ### 🌐 Digital Twin Simulator
-Simulate business scenarios before taking action.
+AI-powered scenario testing:
+Examples:
+- What if sales drop 20%?
+- What if supplier costs rise?
+- What if expansion increases operational load?
 
-Scenario examples:
-- revenue drops by 20%
-- supplier disruption
-- expansion planning
-- pricing strategy change
-- operational risk simulation
-
-AI outputs:
+Outputs:
+- impact analysis
 - risk score
-- projected impact
-- recommended recovery actions
+- AI recommendations
 
 ---
 
 ### ⚡ Automation Center
-Business workflow automation engine.
-
-Automations:
-- alert workflows
-- invoice automation
+Smart automation workflows:
+- alert triggers
 - reporting automation
-- stock monitoring triggers
-- smart notification rules
+- notification rules
+- workflow actions
 
 ---
 
 ### 🚨 Crisis Survival Mode
-Rapid response system for critical business disruptions.
-
-Crisis scenarios:
-- cyber attack
-- revenue collapse
-- cash flow emergency
-- customer churn spike
-- supply chain disruption
-- operational failure
-
-Outputs:
-- emergency action plan
-- priority response checklist
-- AI-guided recovery recommendations
+Emergency resilience toolkit:
+- cyber incident response
+- revenue collapse handling
+- operational crisis recovery
+- AI action plans
 
 ---
 
 ## 🎨 Tech Stack
 
-| Technology | Stack |
-|----------|-------|
-| Framework | Next.js 14 |
-| Language | TypeScript |
-| Styling | Tailwind CSS |
-| Animation | Framer Motion |
-| Charts | Recharts |
-| Icons | Lucide React |
-| UI Design | Glassmorphism + Neon UI |
-| Architecture | Component-based scalable design |
+- **Framework:** Next.js 14
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Charts:** Recharts
+- **Icons:** Lucide React
+- **Architecture:** Modular scalable frontend
 
 ---
 
 ## 🏆 Hackathon Highlights
 
-### Why This Project Stands Out
-✅ Real-world business problem solving  
+Why FutureShield AI stands out:
+
 ✅ AI-powered predictive intelligence  
-✅ Advanced executive dashboard  
-✅ Crisis management capability  
+✅ Business resilience platform  
 ✅ Digital twin simulation  
-✅ Enterprise-grade modular architecture  
-✅ Stunning futuristic UI/UX  
+✅ Crisis management workflows  
+✅ Executive business dashboard  
+✅ Futuristic enterprise UI  
+✅ Real-world business use case  
 
 ---
 
-## 📌 MVP Coverage
-
-Implemented:
-- Executive Dashboard
-- AI Business Copilot
-- Financial Analytics
-- Sales Forecasting
-- Risk Intelligence
-- Competitor Monitoring
-- Digital Twin Simulator
-- Automation Center
-- Crisis Survival Mode
-
----
-
-## 🔮 Future Roadmap
+## 📈 Future Scope
 
 Upcoming enhancements:
 - Voice AI assistant
-- ESG sustainability scoring
-- real API integrations
+- API integrations
 - cloud deployment
-- authentication system
-- team collaboration tools
-- export PDF / PPT reports
+- PDF/PPT report generation
+- team collaboration
 - multilingual support
+- ESG sustainability dashboard
 
 ---
 
@@ -248,3 +217,9 @@ Upcoming enhancements:
 **Developed by INNOVATOR TEAM**
 
 Built for **Hackathon 2026** 🚀
+
+---
+
+## 📜 License
+
+MIT License
